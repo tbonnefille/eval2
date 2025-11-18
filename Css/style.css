@@ -1,0 +1,129 @@
+  h1,h2,h3 {
+  
+    text-align: center;
+    text-decoration: underline;
+  
+
+}
+
+div {
+
+    border: solid black;
+}
+
+  header {
+
+    border: solid black;
+    margin-bottom: 20px;
+  }
+
+
+#main-wrap {
+
+    display:flex;
+    flex-direction:rom;
+    justify-content: space-around;
+}
+
+
+
+#groupe1, #groupe2 {
+
+    border: solid black;
+}
+
+#groupe1 {
+
+    width: 75%;
+}
+
+#perso, #user {
+
+    display: flex;
+    flex-direction: row;
+     justify-content: space-around;
+     border: solid black;
+
+}
+
+#user {
+    width: 75%;
+}
+
+
+p {
+
+    padding: 1px;
+   
+    text-align: center;
+}
+
+
+.not-high {
+
+    background-color: red;
+    color:white;
+}
+
+.not-mid {
+
+     background-color: yellow;
+}
+
+.not-low {
+
+    background-color: cadetblue;
+}
+
+article {
+
+    padding: 2px;
+    border: solid black;
+    margin-bottom: 5px;
+    text-align: center
+}
+
+
+
+#docs {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+
+#groupe2 {
+
+    width: 25%;
+}
+
+#groupbuttons {
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 5px;
+}
+#rsvp {
+
+    width: 40px;
+    high: 20px;
+    background-color: limegreen;
+     text-align:center;
+    margin: 2px;
+}
+ #createevent {
+
+    width: 80px;
+    high: 20px;
+    background-color: blue;
+    text-align:center;
+    margin: 2px;
+    color: white;
+ }
+
+  footer {
+
+    text-align: center;
+    border: solid black;
+    margin-top: 20px;
+  }
